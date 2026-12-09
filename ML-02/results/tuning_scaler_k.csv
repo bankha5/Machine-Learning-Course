@@ -1,0 +1,16 @@
+scaler,k,silhouette
+standard,2,0.3599
+standard,3,0.2592
+standard,4,0.173
+standard,5,0.1667
+standard,6,0.1714
+minmax,2,0.3243
+minmax,3,0.1861
+minmax,4,0.1774
+minmax,5,0.1713
+minmax,6,0.1538
+robust,2,0.4281
+robust,3,0.2526
+robust,4,0.2636
+robust,5,0.1817
+robust,6,0.1882
