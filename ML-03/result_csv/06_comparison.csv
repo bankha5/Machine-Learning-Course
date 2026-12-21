@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1_macro,depth,leaves
+baseline,0.9526,0.7873,0.8089,0.7976,63,2359
+tuned,0.961,0.8651,0.7862,0.8205,15,834
