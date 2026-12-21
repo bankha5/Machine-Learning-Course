@@ -222,3 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .vscode/
+ML-03/data/*.csv
+ML-03/result_csv/train_data.csv
+ML-03/result_csv/test_data.csv
