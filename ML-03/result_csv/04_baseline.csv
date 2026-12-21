@@ -1,2 +1,2 @@
 model,train_acc,test_acc,test_f1,depth,leaves
-baseline,1.0,0.9526,0.7976,63,2359
+baseline,1.0,0.9542,0.8033,59,1978
