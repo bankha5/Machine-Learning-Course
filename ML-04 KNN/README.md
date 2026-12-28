@@ -176,4 +176,3 @@ python KNN_main.py
 ---
 
 Research | Teaching | Innovation
-````[cite: 23, 24]
