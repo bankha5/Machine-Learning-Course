@@ -1,0 +1,11 @@
+weights,k,accuracy,macro_f1
+uniform,1,0.9757,0.8828
+uniform,3,0.9759,0.8927
+uniform,5,0.9741,0.8802
+uniform,7,0.9728,0.8739
+uniform,9,0.9712,0.8674
+distance,1,0.9757,0.8828
+distance,3,0.9765,0.8946
+distance,5,0.9751,0.8846
+distance,7,0.9742,0.8797
+distance,9,0.9725,0.8709

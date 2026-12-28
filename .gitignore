@@ -226,3 +226,4 @@ __marimo__/
 **/result_csv/ecg_raw.csv
 **/result_csv/train_data.csv
 **/result_csv/test_data.csv
+**/result/ecg_raw.csv

@@ -1,0 +1,4 @@
+data/*.csv
+result/ecg_raw.csv
+.venv/
+__pycache__/
